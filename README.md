@@ -4,12 +4,13 @@
 
 ## 换电脑
 
-每台电脑安装 Git、Git LFS 和相同版本的 Godot。首次克隆前运行 `git lfs install`。
+每台电脑安装 Git、Git LFS 和相同版本的 Godot。以下命令使用 GitHub SSH。把克隆和检出分开，可以避开本机 Git for Windows 2.45.1 在克隆时拦截 LFS `post-checkout` 钩子的问题。
 
 ```sh
 git lfs install
-git clone git@github.com:Loremmlel/ZhiLin.git
+git clone --no-checkout git@github.com:Loremmlel/ZhiLin.git
 cd ZhiLin
+git checkout master
 git lfs ls-files
 ```
 
